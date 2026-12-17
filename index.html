@@ -157,10 +157,15 @@
             font-size: 18px;
             transition: 0.3s;
         }
-
         .facility:hover {
             background: #20558b;
             transform: scale(1.04);
+        }
+
+        .labs-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
         }
         .lab {
             background: #102b50;
