@@ -1,0 +1,319 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College of Technology</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        /* Navigation */
+        header {
+            background: #102b50;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #ffcc66;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc66;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 500px;
+            background: linear-gradient(
+                rgba(10, 30, 60, 0.75),
+                rgba(10, 30, 60, 0.75)
+            ), url('https://images.unsplash.com/photo-1562774053-701939374585?w=1600');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #ffbd45;
+            color: #102b50;
+            padding: 13px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        /* General Sections */
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #102b50;
+            margin-bottom: 30px;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Courses */
+        .courses {
+            background: #e9f0f8;
+        }
+
+        .course-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .course-card h3 {
+            color: #174777;
+            margin-bottom: 12px;
+        }
+
+        .course-card p {
+            line-height: 1.6;
+        }
+
+        /* Facilities */
+        .facilities-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .facility {
+            background: #102b50;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .facility:hover {
+            background: #20558b;
+            transform: scale(1.04);
+        }
+
+        /* Contact */
+        .contact {
+            background: #e9f0f8;
+        }
+
+        .contact p {
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        footer {
+            background: #102b50;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>ABC COLLEGE</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <div class="hero" id="home">
+        <div>
+            <h1>Welcome to ABC College</h1>
+            <p>Empowering Students. Building Future Leaders.</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Our College</h2>
+
+        <p>
+            ABC College of Technology is committed to providing
+            quality education and developing skilled professionals.
+            Our institution focuses on academic excellence,
+            innovation, creativity and practical learning.
+            We encourage students to explore their talents and
+            achieve their career goals.
+        </p>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses">
+        <h2 class="section-title">Our Departments</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Computer Science</h3>
+                <p>Learn programming, software development,
+                artificial intelligence and modern technologies.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Information Technology</h3>
+                <p>Explore web development, databases,
+                networking and cybersecurity.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Electronics</h3>
+                <p>Discover electronics, embedded systems
+                and communication technologies.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Mechanical Engineering</h3>
+                <p>Learn design, manufacturing, robotics
+                and mechanical systems.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Facilities -->
+    <section id="facilities">
+        <h2 class="section-title">Campus Facilities</h2>
+
+        <div class="facilities-container">
+            <div class="facility">📚 Digital Library</div>
+            <div class="facility">💻 Computer Labs</div>
+            <div class="facility">🏏 Sports Facilities</div>
+            <div class="facility">🏨 Hostel Facilities</div>
+            <div class="facility">🚌 Transport</div>
+            <div class="facility">📡 Wi-Fi Campus</div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <p>📍 Address: Erode, Tamil Nadu, India</p>
+        <p>📧 Email: info@abccollege.edu</p>
+        <p>📞 Phone: +91 98765 43210</p>
+
+        <a href="mailto:info@abccollege.edu" class="btn">
+            Send Email
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College of Technology. All Rights Reserved.</p>
+        <p>Designed with ❤️ for Education</p>
+    </footer>
+
+    <script>
+        // Welcome message
+        console.log("Welcome to ABC College Website!");
+
+        // Smooth scroll is enabled through CSS.
+    </script>
+
+</body>
+</html>
+```
